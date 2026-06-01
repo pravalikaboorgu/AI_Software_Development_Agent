@@ -1,0 +1,20 @@
+CMD Window 1 (Backend)
+
+cd C:\Users\Pravalika\Desktop\LnTeks\FINAL_PROJECTS\AI_Software_Agent
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+cd backend
+uvicorn app:app --reload
+
+CMD Window 2 (Frontend)
+
+cd C:\Users\Pravalika\Desktop\LnTeks\FINAL_PROJECTS\AI_Software_Agent
+venv\Scripts\activate
+cd frontend
+streamlit run streamlit_app.py
+
+Then open:
+
+Frontend: http://localhost:8501
+Backend Docs: http://127.0.0.1:8000/docs
